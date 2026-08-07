@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body { background: #0A0D10; color: #E7ECF0; font-family: Inter, system-ui, sans-serif; }
+
+@keyframes pulse-soft { 0%,100% { opacity: 1 } 50% { opacity: 0.4 } }
+.animate-pulse-soft { animation: pulse-soft 1.4s ease-in-out infinite; }
+
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-thumb { background: #232B32; border-radius: 4px; }

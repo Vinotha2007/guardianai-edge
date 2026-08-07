@@ -1,0 +1,23 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.db
+virtual_gpio.log
+
+# Node
+node_modules/
+dist/
+
+# Models & datasets (large binaries — track via Git LFS or external storage instead)
+models/*.onnx
+models/*.tflite
+models/*.pte
+datasets/images/
+datasets/labels/
+
+# Env
+.env
+
+# OS
+.DS_Store

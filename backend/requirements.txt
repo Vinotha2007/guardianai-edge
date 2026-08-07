@@ -1,0 +1,15 @@
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+sqlalchemy==2.0.35
+pydantic==2.9.2
+python-multipart==0.0.9
+websockets==13.1
+opencv-python-headless==4.10.0.84
+mediapipe==0.10.14
+ultralytics==8.2.103
+onnxruntime==1.19.2
+numpy==1.26.4
+scipy==1.13.1
+pyttsx3==2.98
+python-jose==3.3.0
+aiofiles==24.1.0
